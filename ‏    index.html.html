@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أذكار يومية</title>
+<style>
+body {
+    font-family: Arial;
+    direction: rtl;
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px auto;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+button {
+    padding: 10px;
+    border: none;
+    background: green;
+    color: white;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📿 أذكار يومية</h1>
+
+<div class="card">
+<p id="zekr">اضغط الزر لعرض ذكر</p>
+<button onclick="showZekr()">عرض ذكر</button>
+</div>
+
+<script>
+const azkar = [
+"سبحان الله",
+"الحمد لله",
+"الله أكبر",
+"لا إله إلا الله",
+"أستغفر الله",
+"اللهم صل وسلم على نبينا محمد"
+];
+
+function showZekr() {
+    const random = Math.floor(Math.random() * azkar.length);
+    document.getElementById("zekr").innerText = azkar[random];
+}
+</script>
+
+</body>
+</html>
